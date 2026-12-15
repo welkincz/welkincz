@@ -23,5 +23,4 @@ edge on every push. The live readout on the page is measured, not decorative.
 <!-- recent starts -->
 [charliebuild](https://github.com/welkincz/charliebuild) — Ship the Christmas 本甲 promo in the approved B design *(Nov 28)*  
 [fun-little-things](https://github.com/welkincz/fun-little-things) — Note the rate comparison in the backlog *(Nov 26)*  
-[advisor-pulse](https://github.com/welkincz/advisor-pulse) — ci(orchestration): diagnose a failed weekly run and draft the fix in an isolated agent (#307) (#360) *(Nov 11)*  
 <!-- recent ends -->
