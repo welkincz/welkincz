@@ -22,5 +22,4 @@ edge on every push. The live readout on the page is measured, not decorative.
 ### Recently
 <!-- recent starts -->
 [charliebuild](https://github.com/welkincz/charliebuild) — Ship the Christmas 本甲 promo in the approved B design *(Nov 28)*  
-[fun-little-things](https://github.com/welkincz/fun-little-things) — Note the rate comparison in the backlog *(Nov 26)*  
 <!-- recent ends -->
